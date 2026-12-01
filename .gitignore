@@ -1,0 +1,5 @@
+.env
+*.db
+digest_state.json
+logs/
+__pycache__/
