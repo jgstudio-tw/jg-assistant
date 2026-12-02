@@ -7,7 +7,7 @@
 - 不需要開對外連接埠：Telegram 長輪詢，電腦只主動連出
 - 只回應你本人：綁定 Chat ID 白名單
 
-> 📺 影片教學：（YouTube 連結）
+> 📺 影片教學：https://youtu.be/fUZ-oir60F8
 > 製作：JG STUDIO
 
 ---
